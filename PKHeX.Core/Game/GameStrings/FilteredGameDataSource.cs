@@ -37,8 +37,8 @@ namespace PKHeX.Core
 
         private static IEnumerable<ComboItem> GetFilteredSpecies(IGameValueLimit sav, GameDataSource source, bool HaX = false)
         {
-            if (HaX)
-                return source.SpeciesDataSource.Where(s => s.Value <= sav.MaxSpeciesID);
+            if( HaX )
+                return source.SpeciesDataSource;//.Where(s => s.Value <= sav.MaxSpeciesID);
 
             // Some games cannot acquire every Species that exists. Some can only acquire a subset.
             switch (sav)
@@ -54,8 +54,8 @@ namespace PKHeX.Core
 
         private static IEnumerable<ComboItem> GetFilteredMoves(IGameValueLimit sav, GameDataSource source, bool HaX = false)
         {
-            if (HaX)
-                return source.HaXMoveDataSource.Where(m => m.Value <= sav.MaxMoveID);
+            if( HaX || true )
+                return source.HaXMoveDataSource;//.Where(m => m.Value <= sav.MaxMoveID);
 
             var legal = source.LegalMoveDataSource;
             switch (sav)

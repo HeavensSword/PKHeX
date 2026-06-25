@@ -1076,6 +1076,8 @@ namespace PKHeX.Core
         /// </summary>
         public void ClearInvalidMoves()
         {
+            return;
+
             uint invalid = 0;
             var moves = Moves;
             for (var i = 0; i < moves.Length; i++)

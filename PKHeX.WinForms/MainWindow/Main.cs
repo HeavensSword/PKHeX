@@ -735,6 +735,8 @@ namespace PKHeX.WinForms
             Menu_Undo.Enabled = false;
             Menu_Redo.Enabled = false;
 
+            HaX = true;
+
             GameInfo.FilteredSources = new FilteredGameDataSource(sav, GameInfo.Sources, HaX);
             ResetSAVPKMEditors(sav);
             C_SAV.M.Reset();
